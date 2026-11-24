@@ -5,6 +5,7 @@
     --bg-header: #e2e8f0;
     --text-color: #0f172a;
     --accent-color: #2563eb;
+    --visited-color: #1d4ed8;
     --border-color: #cbd5e1;
 }
 
@@ -15,6 +16,7 @@ html.dark-theme {
     --bg-header: #0f162a;
     --text-color: #e2e8f0;
     --accent-color: #3b82f6;
+    --visited-color: #7dd3fc;
     --border-color: #1e293b;
 }
 
@@ -201,4 +203,12 @@ html.dark-theme .slider:before {
 .navbar abbr[title]:hover::after {
     top: 130%;
     bottom: auto;
+}
+
+.main-container a {
+    color: var(--accent-color);
+}
+
+.main-container a:visited {
+    color: var(--visited-color);
 }
