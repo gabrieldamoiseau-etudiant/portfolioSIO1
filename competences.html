@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences - Portfolio DAMOISEAU</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+    if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.classList.add('dark-theme');
+    }
+</script>
+</head>
+<body>
+
+    <header class="navbar">
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            <span class="separator">|</span>
+            <a href="etudes.html">Études</a>
+            <span class="separator">|</span>
+            <a href="competences.html" class="active">Compétences</a>
+            <span class="separator">|</span>
+            <a href="projets.html">Projets</a>
+        </nav>
+        <div class="titre-site">
+            <span class="titre-site"><strong>Portfolio étudiant de Gabriel DAMOISEAU | Compétences</strong></span>
+        </div>
+        <div class="switch-container">
+            <label class="switch">
+                <input type="checkbox" id="theme-checkbox">
+                <span class="slider"></span>
+            </label>
+            <span class="switch-label">Clair/Sombre</span>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="content-section">
+            <h1>Mes Compétences</h1>
+            <p>Panorama de mes acquis techniques en administration, scripting et environnements système.</p>
+
+            <div class="skill-card">
+                <h2>Systèmes & Réseaux</h2>
+                <ul>
+                    <li><strong>Linux :</strong> Debian, Arch Linux (gestion sous divers environnements de bureau comme KDE Plasma, GNOME, LXQt, XFCE, Deepin, ou en mode console noGUI via Bash, Shell, Python, Fish).</li>
+                    <li><strong>Windows :</strong> Administration de Windows 10 et 11.</li>
+                    <li><strong>Mobile :</strong> Android (de la version 9 à 16), manipulation ADB, Fastboot, root, déverrouillage de bootloader, installation d'OS alternatifs et maintenance bas niveau (sur Xiaomi, Google, Motorola).</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h2>En cours d'apprentissage</h2>
+                <ul>
+                    <li><strong>Universel :</strong> C++, Python.</li>
+                    <li><strong>Web :</strong> PHP, HTML, JavaScript, CSS.</li>
+                    <li><strong>Bases de données :</strong> Gestion et requêtage SQL.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-col">
+            <h4>CONTACT :</h4>
+            <p>Mail : gabrieldamoiseau.mobile@gmail.com</p>
+            <p>N° Tel : 07 43 15 89 08</p>
+        </div>
+        <div class="footer-col footer-right">
+            <p>CGU</p>
+            <p>Site étudiant, CC BY-NC-SA 4.0</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

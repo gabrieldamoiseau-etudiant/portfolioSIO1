@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Études - Portfolio DAMOISEAU</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Si le localStorage indique "dark", on applique la classe dès le chargement
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-theme');
+        }
+    </script>
+</head>
+
+<body>
+    <header class="navbar">
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            <span class="separator">|</span>
+            <a href="etudes.html" class="active">Études</a>
+            <span class="separator">|</span>
+            <a href="competences.html">Compétences</a>
+            <span class="separator">|</span>
+            <a href="projets.html">Projets</a>
+        </nav>
+        <div class="titre-site">
+            <span class="titre-site"><strong>Portfolio étudiant de Gabriel DAMOISEAU | Études</strong></span>
+        </div>
+        <div class="switch-container">
+            <label class="switch">
+                <input type="checkbox" id="theme-checkbox">
+                <span class="slider"></span>
+            </label>
+            <span class="switch-label">Clair/Sombre</span>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="content-section">
+            <h1>Mes Études</h1>
+
+            <div class="skill-card">
+                <h3>Diplômes dans l'ordre chronologique</h3>
+                <ul>
+                    <li>2022 : Brevet des collèges au collège Clermont de Pau (64)- Admis mention Très bien</li>
+                    <li>2026 : Baccalauréat Technologique STI2D (Sciences et Technologies de l'Industrie et du Développement Durable) au lycée Saint Cricq de Pau (64)- Admis mention Très bien avec Félicitations du Jury<br></br></li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <h3>Formations</h3>
+                <ul>
+                    <li><strong>2018-2022 :</strong> Collège</li>
+                    <li><strong>2022-2024 :</strong> Seconde et Première Générale Spécialités <abbr title="Humanités, Littérature et Philosophie">HLP</abbr>, <abbr title="Sciences Économiques et Sociales">SES</abbr></li>
+                    <li><strong>2024-2026 :</strong> Première et Terminale Technologique <abbr title="Sciences et Technologies de l'Industrie et du Développement Durable">STI2D</abbr></li>
+                    <li><strong>2026 - Aujourd'hui :</strong> BTS SIO 1ère Année</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-col">
+            <h4>CONTACT :</h4>
+            <p>Mail : gabrieldamoiseau.mobile@gmail.com</p>
+            <p>N° Tel : 07 43 15 89 08</p>
+        </div>
+        <div class="footer-col footer-right">
+            <p>CGU</p>
+            <p>Site étudiant, CC BY-NC-SA 4.0</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
