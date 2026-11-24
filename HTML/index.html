@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Accueil - Portfolio DAMOISEAU</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/CSS/style.css">
     <script>
         // Si le localStorage indique "dark", on applique la classe dès le chargement
         if (localStorage.getItem('theme') === 'dark') {
@@ -16,24 +16,29 @@
 <body>
     <header class="navbar">
         <nav class="nav-links">
-            <a href="index.html" class="active">Accueil</a>
+            <a href="/HTML/index.html" class="active">Accueil</a>
             <span class="separator">|</span>
-            <a href="etudes.html">Études</a>
+            <a href="/HTML/etudes.html">Études</a>
             <span class="separator">|</span>
-            <a href="competences.html">Compétences</a>
+            <a href="/HTML/competences.html">Compétences</a>
             <span class="separator">|</span>
-            <a href="projets.html">Projets</a>
+            <a href="/HTML/projets.html">Projets</a>
         </nav>
         <div class="titre-site">
             <span class="titre-site"><strong>Portfolio étudiant de Gabriel DAMOISEAU | Accueil</strong></span>
         </div>
         <div class="switch-container">
-            <label class="switch">
-                <input type="checkbox" id="theme-checkbox">
-                <span class="slider"></span>
-            </label>
-            <span class="switch-label">Clair/Sombre</span>
-        </div>
+    <abbr title="Icône soleil par Ngan Le Quynh via Vecteezy.com">
+        <img src="../Images/soleil.svg" alt="Soleil">
+    </abbr>
+    <label class="switch">
+        <input type="checkbox" id="theme-checkbox">
+        <span class="slider"></span>
+    </label>
+    <abbr title="Icône Lune par Ngan Le Quynh via Vecteezy.com">
+        <img src="../Images/lune.svg" alt="Lune">
+    </abbr>
+</div>
     </header>
 
 
@@ -46,14 +51,14 @@
             <div class="skill-card">
                 <h3>Pour accéder aux diverses pages, veuillez utiliser le menu caroussel en haut de la page ou cliquez sur les menus en surbrillance ci-dessous.<br><br/></h3>
                 <ul>
-                    <li><a href="index.html"><strong>Accueil :</strong></a> Qui suis-je ?</li>
-                    <li><a href="etudes.html"><strong>Études :</strong></a> Du collège aux études supérieures, découvrez mon parcours.</li>
-                    <li><a href="competences.html"><strong>Compétences :</strong></a> Mes compétences acquises ou en cours d'acquisition dans le cadre de mes études ou de mes recherches personnelles.</li>
-                    <li><a href="projets.html"><strong>Projets :</strong></a> La liste de mes expériences scolaires et professionnelles. La page sera particulièrement mise à jour avec le temps.</li>
+                    <li><a href="/HTML/index.html"><strong>Accueil :</strong></a> Qui suis-je ?</li>
+                    <li><a href="/HTML/etudes.html"><strong>Études :</strong></a> Du collège aux études supérieures, découvrez mon parcours.</li>
+                    <li><a href="/HTML/competences.html"><strong>Compétences :</strong></a> Mes compétences acquises ou en cours d'acquisition dans le cadre de mes études ou de mes recherches personnelles.</li>
+                    <li><a href="/HTML/projets.html"><strong>Projets :</strong></a> La liste de mes expériences scolaires et professionnelles. La page sera particulièrement mise à jour avec le temps.</li>
                 </ul>
             </div>
             <div class="skill-card">
-                <img src="Images/accueil-temp.jpg" style="display: block; margin-left: auto; margin-right: auto; width: 50%;">
+                <img src="/Images/accueil-temp.png" style="display: block; margin-left: auto; margin-right: auto; width: 50%;">
             </div>
         </section>
     </main>
@@ -72,6 +77,6 @@
         </div>
     </footer>
 
-    <script src="main.js"></script>
+    <script src="/Javascript/main.js"></script>
 </body>
 </html>

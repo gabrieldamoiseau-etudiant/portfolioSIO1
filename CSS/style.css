@@ -189,3 +189,16 @@ html.dark-theme .slider:before {
         display: none; /* Cache le texte sur petit écran, l'interrupteur se suffit à lui-même */
     }
 }
+
+.switch-container img {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+/* Spécifiquement pour les infobulles placées dans la navbar */
+.navbar abbr[title]:hover::after {
+    top: 130%;
+    bottom: auto;
+}
