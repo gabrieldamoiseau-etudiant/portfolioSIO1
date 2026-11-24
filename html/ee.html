@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easter Egg - Portfolio DAMOISEAU</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+    <script>
+        // Si le localStorage indique "dark", on applique la classe dès le chargement
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-theme');
+        }
+    </script>
+</head>
+
+<body>
+    <header class="navbar">
+        <nav class="nav-links">
+            <a href="../index.html">Accueil</a>
+            <span class="separator">|</span>
+            <a href="../html/etudes.html">Études</a>
+            <span class="separator">|</span>
+            <a href="../html/competences.html">Compétences</a>
+            <span class="separator">|</span>
+            <a href="../html/projets.html">Projets</a>
+        </nav>
+        <div class="titre-site">
+            <span><strong>Portfolio étudiant de Gabriel DAMOISEAU | Easter Egg</strong></span>
+        </div>
+       <div class="switch-container">
+    <abbr title="Icône Soleil par Ngan Le Quynh via Vecteezy.com">
+        <img src="../images/soleil.svg" alt="Soleil">
+    </abbr>
+    <label class="switch">
+        <input type="checkbox" id="theme-checkbox">
+        <span class="slider"></span>
+    </label>
+    <abbr title="Icône Lune par Ngan Le Quynh via Vecteezy.com">
+        <img src="../images/lune.svg" alt="Lune">
+    </abbr>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="content-section">
+            <h1>Vous avez trouvé l'Easter Egg/Œuf de Pâques du site ! Je dirais bien bravo, mais c'est assez inutile en vrai... Enfin bon voilà. Bravo quand-même, je crois.<br>...<br>Ça va vous sinon ?</h1>
+            <p><br> Pour la peine ;) :</p>
+            <img src="../images/nyancatarcenciel.gif" alt="Nyan Cat Easter Egg">
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-col">
+            <h4>CONTACT :</h4>
+            <p>Mail : gabrielXXX@XXX.fr</p>
+            <p>N° Tel : 07 XX XX XX XX</p>
+        </div>
+        <div class="footer-col footer-right">
+            <p><a href="../html/mentionslegales.html">Mentions Légales</a></p>
+            <p>Site étudiant — Licence 
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

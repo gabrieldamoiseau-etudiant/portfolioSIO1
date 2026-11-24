@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Études - Portfolio DAMOISEAU</title>
-    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
     <script>
         // Si le localStorage indique "dark", on applique la classe dès le chargement
         if (localStorage.getItem('theme') === 'dark') {
@@ -16,27 +17,27 @@
 <body>
     <header class="navbar">
         <nav class="nav-links">
-            <a href="../HTML/index.html">Accueil</a>
+            <a href="../index.html">Accueil</a>
             <span class="separator">|</span>
-            <a href="../HTML/etudes.html" class="active">Études</a>
+            <a href="../html/etudes.html" class="active">Études</a>
             <span class="separator">|</span>
-            <a href="../HTML/competences.html">Compétences</a>
+            <a href="../html/competences.html">Compétences</a>
             <span class="separator">|</span>
-            <a href="../HTML/projets.html">Projets</a>
+            <a href="../html/projets.html">Projets</a>
         </nav>
         <div class="titre-site">
             <span class="titre-site"><strong>Portfolio étudiant de Gabriel DAMOISEAU | Études</strong></span>
         </div>
        <div class="switch-container">
-    <abbr title="Icône soleil par Ngan Le Quynh via Vecteezy.com">
-        <img src="../Images/soleil.svg" alt="Soleil">
+    <abbr title="Icône Soleil par Ngan Le Quynh via Vecteezy.com">
+        <img src="../images/soleil.svg" alt="Soleil">
     </abbr>
     <label class="switch">
         <input type="checkbox" id="theme-checkbox">
         <span class="slider"></span>
     </label>
     <abbr title="Icône Lune par Ngan Le Quynh via Vecteezy.com">
-        <img src="../Images/lune.svg" alt="Lune">
+        <img src="../images/lune.svg" alt="Lune">
     </abbr>
 </div>
     </header>
@@ -49,7 +50,7 @@
                 <h3>Diplômes dans l'ordre chronologique</h3>
                 <ul>
                     <li><strong>2022 :</strong> Brevet des collèges au collège Clermont de Pau (64)- Admis mention Très bien</li>
-                    <li><strong>2026 :</strong> Baccalauréat Technologique STI2D (Sciences et Technologies de l'Industrie et du Développement Durable) au lycée Saint Cricq de Pau (64)- Admis mention Très bien avec Félicitations du Jury<br></br></li>
+                    <li><strong>2026 :</strong> Baccalauréat Technologique STI2D (Sciences et Technologies de l'Industrie et du Développement Durable) au lycée Saint Cricq de Pau (64)- Admis mention Très bien avec Félicitations du Jury<br></li>
                 </ul>
             </div>
             <div class="skill-card">
@@ -58,12 +59,12 @@
                     <li><strong>2018-2022 :</strong> Collège</li>
                     <li><strong>2022-2024 :</strong> Seconde et Première Générale Spécialités <abbr title="Humanités, Littérature et Philosophie">HLP</abbr>, <abbr title="Sciences Économiques et Sociales">SES</abbr></li>
                     <li><strong>2024-2026 :</strong> Première et Terminale Technologique <abbr title="Sciences et Technologies de l'Industrie et du Développement Durable">STI2D</abbr></li>
-                    <li><strong>2026 - Aujourd'hui :</strong> BTS SIO 1ère Année<br></br></li>
+                    <li><strong>2026 - Aujourd'hui :</strong> BTS SIO 1ère Année<br></li>
                 </ul>
             </div>
             <div class="skill-card">
-                <img src="../Images/baccalaureat-bdx.jpeg" style="display: block; margin-left: auto; margin-right: auto; width: 50%;">
-                <p><br></br><strong>- Remise du Baccalauréat Technologique par le recteur de la Région Nouvelle-Aquitaine, Jean-Marc HUART, le 16 Juillet 2026 à Bordeaux.<br></br></strong></p>
+                <img src="../images/baccalaureat-bdx.jpeg" style="display: block; margin-left: auto; margin-right: auto; width: 50%;">
+                <p><br><strong>- Remise du Baccalauréat Technologique par le recteur de la Région Nouvelle-Aquitaine, Jean-Marc HUART, le 16 Juillet 2026 à Bordeaux.<br></strong></p>
                 <p><strong>- Cette distinction honorifique récompense les 10 meilleurs bacheliers de l'académie dans leur section respective (Général, Technologique et Professionel).</strong></p>
             </div>
         </section>
@@ -72,15 +73,16 @@
     <footer class="footer">
         <div class="footer-col">
             <h4>CONTACT :</h4>
-            <p>Mail : gabrieldamoiseau.mobile@gmail.com</p>
-            <p>N° Tel : 07 43 15 89 08</p>
+            <p>Mail : gabrielXXX@XXX.fr</p>
+            <p>N° Tel : 07 XX XX XX XX</p>
         </div>
         <div class="footer-col footer-right">
-            <p>CGU</p>
-            <p>Site étudiant, CC BY-NC-SA 4.0</p>
+            <p><a href="../html/mentionslegales.html" class="active">Mentions Légales</a></p>
+            <p>Site étudiant — Licence 
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+            </p>
         </div>
     </footer>
 
-    <script src="../Javascript/main.js"></script>
 </body>
 </html>

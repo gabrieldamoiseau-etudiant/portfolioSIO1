@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Portfolio DAMOISEAU</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+    <script>
+        // Si le localStorage indique "dark", on applique la classe dès le chargement
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-theme');
+        }
+    </script>
+</head>
+
+<body>
+    <header class="navbar">
+        <nav class="nav-links">
+            <a href="../index.html" class="active">Accueil</a>
+            <span class="separator">|</span>
+            <a href="../html/etudes.html">Études</a>
+            <span class="separator">|</span>
+            <a href="../html/competences.html">Compétences</a>
+            <span class="separator">|</span>
+            <a href="../html/projets.html">Projets</a>
+        </nav>
+        <div class="titre-site">
+            <span class="titre-site"><strong>Portfolio étudiant de Gabriel DAMOISEAU | Accueil</strong></span>
+        </div>
+        <div class="switch-container">
+    <abbr title="Icône Soleil par Ngan Le Quynh via Vecteezy.com">
+        <img src="../images/soleil.svg" alt="Soleil">
+    </abbr>
+    <label class="switch">
+        <input type="checkbox" id="theme-checkbox">
+        <span class="slider"></span>
+    </label>
+    <abbr title="Icône Lune par Ngan Le Quynh via Vecteezy.com">
+        <img src="../images/lune.svg" alt="Lune">
+    </abbr>
+        </div>
+    </header>
+
+
+
+    <main class="main-container">
+        <section class="content-section">
+            <h4>Page d'accueil</h4>
+            <h1>Bienvenue !</h1>
+
+            <div class="skill-card">
+                <h3>Pour accéder aux diverses pages, veuillez utiliser la barre de navigation en haut de la page ou cliquez sur les menus en surbrillance ci-dessous.<br><br/></h3>
+                <ul>
+                    <li><a href="../index.html"><strong>Accueil :</strong></a> Qui suis-je ?</li>
+                    <li><a href="../html/etudes.html"><strong>Études </strong></a><a href="../html/ee.html"><strong>:</strong></a> Du collège aux études supérieures, découvrez mon parcours.</li>
+                    <li><a href="../html/competences.html"><strong>Compétences :</strong></a> Mes compétences acquises ou en cours d'acquisition dans le cadre de mes études ou de mes recherches personnelles.</li>
+                    <li><a href="../html/projets.html"><strong>Projets :</strong></a> La liste de mes expériences scolaires et professionnelles. La page sera particulièrement mise à jour avec le temps.</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <img src="../images/accueil-temp.png" style="display: block; margin-left: auto; margin-right: auto; width: 50%;">
+            </div>
+        </section>
+    </main>
+
+
+    
+    <footer class="footer">
+        <div class="footer-col">
+            <h4>CONTACT :</h4>
+            <p>Mail : gabrielXXX@XXX.fr</p>
+            <p>N° Tel : 07 XX XX XX XX</p>
+        </div>
+        <div class="footer-col footer-right">
+            <p><a href="../html/mentionslegales.html">Mentions Légales</a></p>
+            <p>Site étudiant — Licence 
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

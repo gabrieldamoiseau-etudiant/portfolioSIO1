@@ -4,35 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Compétences - Portfolio DAMOISEAU</title>
-    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+    <script>
+    // Si le localStorage indique "dark", on applique la classe dès le chargement
+    if (localStorage.getItem('theme') === 'dark') {
+         document.documentElement.classList.add('dark-theme');
+    }
+</script>
 </head>
 <body>
 
     <header class="navbar">
         <nav class="nav-links">
-            <a href="/HTML/index.html">Accueil</a>
+            <a href="../index.html">Accueil</a>
             <span class="separator">|</span>
-            <a href="/HTML/etudes.html">Études</a>
+            <a href="../html/etudes.html">Études</a>
             <span class="separator">|</span>
-            <a href="/HTML/competences.html" class="active">Compétences</a>
+            <a href="../html/competences.html" class="active">Compétences</a>
             <span class="separator">|</span>
-            <a href="/HTML/projets.html">Projets</a>
+            <a href="../html/projets.html">Projets</a>
         </nav>
         <div class="titre-site">
             <span class="titre-site"><strong>Portfolio étudiant de Gabriel DAMOISEAU | Compétences</strong></span>
         </div>
         <div class="switch-container">
-    <abbr title="Icône soleil par Ngan Le Quynh via Vecteezy.com">
-        <img src="../Images/soleil.svg" alt="Soleil">
+    <abbr title="Icône Soleil par Ngan Le Quynh via Vecteezy.com">
+        <img src="../images/soleil.svg" alt="Soleil">
     </abbr>
     <label class="switch">
         <input type="checkbox" id="theme-checkbox">
         <span class="slider"></span>
     </label>
     <abbr title="Icône Lune par Ngan Le Quynh via Vecteezy.com">
-        <img src="../Images/lune.svg" alt="Lune">
+        <img src="../images/lune.svg" alt="Lune">
     </abbr>
-</div>
+        </div>
     </header>
 
     <main class="main-container">
@@ -63,15 +70,16 @@
     <footer class="footer">
         <div class="footer-col">
             <h4>CONTACT :</h4>
-            <p>Mail : gabrieldamoiseau.mobile@gmail.com</p>
-            <p>N° Tel : 07 43 15 89 08</p>
+            <p>Mail : gabrielXXX@XXX.fr</p>
+            <p>N° Tel : 07 XX XX XX XX</p>
         </div>
         <div class="footer-col footer-right">
-            <p>CGU</p>
-            <p>Site étudiant, CC BY-NC-SA 4.0</p>
+            <p><a href="../html/mentionslegales.html">Mentions Légales</a></p>
+            <p>Site étudiant — Licence 
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+            </p>
         </div>
     </footer>
 
-    <script src="/Javascript/main.js"></script>
 </body>
 </html>

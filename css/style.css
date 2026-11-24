@@ -212,3 +212,11 @@ html.dark-theme .slider:before {
 .main-container a:visited {
     color: var(--visited-color);
 }
+
+/* Exemple pour des blocs de texte long type mentions légales */
+.mentions-legales {
+    font-family: system-ui, -apple-system, Roboto, sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 70ch; /* Limite la largeur des lignes pour éviter de fatiguer l'œil */
+}
