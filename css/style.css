@@ -1,82 +1,96 @@
-/* Thème Clair par défaut */
+/* ==========================================================================
+   1. VARIABLES DE THÈME (CUSTOM PROPERTIES CSS)
+   Permet de changer les couleurs d'un coup sans réécrire toutes les règles.
+   ========================================================================== */
+
+/* Thème Clair par défaut (appliqué sur la racine :root / html) */
 :root {
-    --bg-page: #f1f5f9;
-    --bg-card: #ffffff;
-    --bg-header: #e2e8f0;
-    --text-color: #0f172a;
-    --accent-color: #2563eb;
-    --visited-color: #1d4ed8;
-    --border-color: #cbd5e1;
+    --bg-page: #f1f5f9;       /* Fond général de la page (gris-bleu très clair) */
+    --bg-card: #ffffff;       /* Fond du conteneur principal (blanc) */
+    --bg-header: #e2e8f0;     /* Fond de la barre de navigation et du pied de page */
+    --text-color: #0f172a;    /* Couleur principale du texte (bleu très sombre) */
+    --accent-color: #2563eb;  /* Couleur d'accentuation : titres, liens, état actif */
+    --visited-color: #1d4ed8; /* Couleur des liens déjà visités en mode clair */
+    --border-color: #cbd5e1;  /* Couleur des bordures et séparateurs */
 }
 
-/* Thème Sombre */
+/* Thème Sombre : actif uniquement quand <html> possède la classe "dark-theme" */
 html.dark-theme {
-    --bg-page: #0a0f1d;
-    --bg-card: #131b31;
-    --bg-header: #0f162a;
-    --text-color: #e2e8f0;
-    --accent-color: #3b82f6;
-    --visited-color: #7dd3fc;
-    --border-color: #1e293b;
+    --bg-page: #0a0f1d;       /* Fond nuit profonde */
+    --bg-card: #131b31;       /* Fond des cartes / zone centrale */
+    --bg-header: #0f162a;     /* Fond header / footer */
+    --text-color: #e2e8f0;    /* Texte clair pour un bon contraste */
+    --accent-color: #3b82f6;  /* Bleu plus lumineux sur fond sombre */
+    --visited-color: #7dd3fc; /* Bleu glacier lisible sur fond sombre (évite le violet) */
+    --border-color: #1e293b;  /* Bordure discrète */
 }
 
-/* Correction du sélecteur universel */
+/* ==========================================================================
+   2. RÉINITIALISATION ET STRUCTURE GÉNÉRALE
+   ========================================================================== */
+
+/* Sélecteur universel (*) : applique la règle à tous les éléments HTML */
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+    box-sizing: border-box; /* Inclut padding et border dans la largeur/hauteur totale */
+    margin: 0;              /* Supprime les marges par défaut du navigateur */
+    padding: 0;             /* Supprime les retraits par défaut du navigateur */
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: var(--bg-page);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Pile de polices avec repli */
+    background-color: var(--bg-page); /* Utilise la variable du thème actif */
     color: var(--text-color);
-    line-height: 1.6;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+    line-height: 1.6;       /* Interligne confortable pour la lecture */
+    display: flex;          /* Active Flexbox pour structurer verticalement la page */
+    flex-direction: column; /* Empile header, main et footer de haut en bas */
+    min-height: 100vh;      /* Garantit que la page fait au moins la hauteur de l'écran */
 }
 
-/* Navbar en mode Grid 3 colonnes pour un centrage parfait */
+/* ==========================================================================
+   3. BARRE DE NAVIGATION (NAVBAR) ET INTERRUPTEUR DE THÈME
+   ========================================================================== */
+
 .navbar {
     background-color: var(--bg-header);
     border-bottom: 1px solid var(--border-color);
     padding: 1rem 2rem;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+    justify-content: space-between; /* Espace les blocs aux extrémités */
+    align-items: center;           /* Centre verticalement les éléments */
+    position: sticky;              /* Reste collée en haut lors du défilement */
+    top: 0;                        /* Se fixe à 0px du haut de la fenêtre */
+    z-index: 100;                  /* Passe au-dessus du contenu quand on scrolle */
 }
 
 .titre-site {
-    position: sticky;
-    left: 50%;
-    transform: translateX(-50%);
+    position: absolute;            /* Positionné par rapport à la navbar */
+    left: 60%;                     /* Place le bord gauche au milieu de la navbar */
+    transform: translateX(-50%);   /* Décale de moitié de sa propre largeur pour centrer */
     font-size: 0.95rem;
     color: var(--text-color);
-    opacity: 0.8;
-    white-space: nowrap; /* Empêche le texte de revenir à la ligne */
-    pointer-events: none;
+    opacity: 0.8;                  /* Légère transparence pour un rendu sobre */
+    white-space: nowrap;           /* Interdit le retour à la ligne sur ce titre */
+    pointer-events: none;          /* Évite que le texte bloque des clics éventuels */
 }
 
 .switch-container {
     display: flex;
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.75rem;                  /* Espace régulier entre les éléments du switch */
     font-size: 0.9rem;
     font-weight: 600;
 }
 
 .nav-links a {
     color: var(--text-color);
-    text-decoration: none;
+    text-decoration: none;         /* Retire le soulignement par défaut des liens, ce n'est pas vraiment esthétique sinon */
     font-weight: 600;
     padding: 0 0.5rem;
 }
 
-.nav-links a:hover, .nav-links a.active {
+/* Survol ou lien de la page courante (.active) */
+.nav-links a:hover,
+.nav-links a.active {
     color: var(--accent-color);
 }
 
@@ -84,7 +98,7 @@ body {
     color: var(--border-color);
 }
 
-/* Style du Switch Visuel */
+/* Switch visuel (case à cocher masquée + curseur personnalisé) */
 .switch {
     position: relative;
     display: inline-block;
@@ -93,7 +107,7 @@ body {
 }
 
 .switch input {
-    opacity: 0;
+    opacity: 0;     /* Cache la checkbox native tout en gardant l'accessibilité */
     width: 0;
     height: 0;
 }
@@ -101,24 +115,26 @@ body {
 .slider {
     position: absolute;
     cursor: pointer;
-    top: 0; left: 0; right: 0; bottom: 0;
+    top: 0; left: 0; right: 0; bottom: 0; /* Remplit tout le label .switch */
     background-color: #334155;
-    transition: 0.3s;
-    border-radius: 24px;
+    transition: 0.3s;              /* Animation fluide de 0,3s */
+    border-radius: 24px;           /* Forme de pilule arrondie, rectangle au bords arrondis */
 }
 
+/* Cercle blanc mobile à l'intérieur du switch */
 .slider:before {
     position: absolute;
-    content: "";
+    content: "";                   /* Obligatoire pour afficher un pseudo-élément */
     height: 18px;
     width: 18px;
     left: 3px;
     bottom: 3px;
     background-color: white;
     transition: 0.3s;
-    border-radius: 50%;
+    border-radius: 100%;            /* Forme circulaire, 50% marche aussi apparemment, relation avec un carré */
 }
 
+/* État coché : décale le rond vers la droite */
 input:checked + .slider {
     background-color: var(--accent-color);
 }
@@ -127,22 +143,48 @@ input:checked + .slider:before {
     transform: translateX(24px);
 }
 
-/* Conteneur Central */
+/* Synchronise l'apparence du switch dès le chargement si le thème sombre est actif */
+html.dark-theme .slider {
+    background-color: var(--accent-color);
+}
+
+html.dark-theme .slider:before {
+    transform: translateX(24px);
+}
+
+/* Icônes soleil / lune à côté du switch */
+.switch-container img {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+/* Affiche l'infobulle sous l'icône dans la navbar pour éviter d'être coupée en haut */
+.navbar abbr[title]:hover::after {
+    top: 130%;
+    bottom: auto;
+}
+
+/* ==========================================================================
+   4. CONTENU PRINCIPAL ET PIED DE PAGE (FOOTER)
+   ========================================================================== */
+
 .main-container {
     background-color: var(--bg-card);
-    width: 90%;
-    max-width: 850px;
-    margin: 2rem auto;
+    width: 90%;                    /* S'adapte aux petits écrans */
+    max-width: 850px;              /* Plafonne la largeur sur grand écran */
+    margin: 2rem auto;             /* Centre horizontalement avec marge haut/bas */
     padding: 2rem;
     border-radius: 8px;
     border: 1px solid var(--border-color);
-    flex: 1;
+    flex: 1;                       /* Occupe l'espace libre pour pousser le footer en bas */
 }
 
 .hero-image img {
     width: 100%;
     max-height: 300px;
-    object-fit: cover;
+    object-fit: cover;             /* Recadre proprement sans déformer l'image */
     border-radius: 6px;
     margin-bottom: 1.5rem;
 }
@@ -156,7 +198,24 @@ input:checked + .slider:before {
     margin: 1.5rem 0 1.5rem 2rem;
 }
 
-/* Footer */
+/* Liens dans le contenu principal */
+.main-container a {
+    color: var(--accent-color);
+}
+
+.main-container a:visited {
+    color: var(--visited-color);
+}
+
+/* Bloc dédié aux textes longs (ex. mentions légales) */
+.mentions-legales {
+    font-family: system-ui, -apple-system, Roboto, sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 70ch;            /* Limite la largeur à 70 caractères pour le confort */
+}
+
+/* Pied de page */
 .footer {
     background-color: var(--bg-header);
     border-top: 1px solid var(--border-color);
@@ -170,53 +229,13 @@ input:checked + .slider:before {
     color: var(--accent-color);
 }
 
-/* Force la position du switch en mode sombre si la classe html.dark-theme est présente */
-html.dark-theme .slider {
-    background-color: var(--accent-color);
-}
+/* ================================
+   5. ADAPTATION AUX ÉCRANS ÉTROITS
+   ================================ */
 
-html.dark-theme .slider:before {
-    transform: translateX(24px);
-}
-
-/* Masque le titre central si la fenêtre fait moins de 900px de large */
+/* Au-dessous de 1300px, on libère de la place dans la barre de navigation */
 @media (max-width: 1300px) {
     .titre-site {
-        display: none;
+        display: none;        /* Masque le titre central pour éviter les chevauchements */
     }
-}
-
-@media (max-width: 1300px) {
-    .switch-label {
-        display: none; /* Cache le texte sur petit écran, l'interrupteur se suffit à lui-même */
-    }
-}
-
-.switch-container img {
-    width: 30px;
-    height: 30px;
-    vertical-align: middle;
-    display: inline-block;
-}
-
-/* Spécifiquement pour les infobulles placées dans la navbar */
-.navbar abbr[title]:hover::after {
-    top: 130%;
-    bottom: auto;
-}
-
-.main-container a {
-    color: var(--accent-color);
-}
-
-.main-container a:visited {
-    color: var(--visited-color);
-}
-
-/* Exemple pour des blocs de texte long type mentions légales */
-.mentions-legales {
-    font-family: system-ui, -apple-system, Roboto, sans-serif;
-    font-size: 1rem;
-    line-height: 1.7;
-    max-width: 70ch; /* Limite la largeur des lignes pour éviter de fatiguer l'œil */
 }
