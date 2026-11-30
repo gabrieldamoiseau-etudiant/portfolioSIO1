@@ -64,7 +64,7 @@ body {
 
 .titre-site {
     position: absolute;            /* Positionné par rapport à la navbar */
-    left: 60%;                     /* Place le bord gauche au milieu de la navbar */
+    left: 55%;                     /* Place le bord gauche au milieu de la navbar */
     transform: translateX(-50%);   /* Décale de moitié de sa propre largeur pour centrer */
     font-size: 0.95rem;
     color: var(--text-color);
@@ -233,9 +233,163 @@ html.dark-theme .slider:before {
    5. ADAPTATION AUX ÉCRANS ÉTROITS
    ================================ */
 
-/* Au-dessous de 1300px, on libère de la place dans la barre de navigation */
-@media (max-width: 1300px) {
+/* Au-dessous de 1600px, on libère de la place dans la barre de navigation */
+@media (max-width: 1600px) {
     .titre-site {
         display: none;        /* Masque le titre central pour éviter les chevauchements */
     }
+}
+
+/* ======================================
+   6. Éléments interactifs (PDF et carte)
+   ====================================== */
+
+/* Barre d'actions au-dessus de l'afficheur PDF */
+.doc-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.doc-tabs,
+.doc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.doc-btn,
+.doc-link {
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: 1px solid var(--accent-color);
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 0.92rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.doc-btn.is-active {
+    background: var(--accent-color);
+    color: #fff;
+}
+
+.doc-btn-secondary {
+    opacity: 0.9;
+}
+
+.doc-caption {
+    font-size: 0.9rem;
+    opacity: 0.85;
+    margin-bottom: 10px;
+}
+
+/* Zone dédiée avec défilement interne */
+.pdf-scroll-box {
+    width: 100%;
+    height: 540px;
+    overflow: auto;
+    border-radius: 8px;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+}
+
+.pdf-scroll-box.is-expanded {
+    height: 820px;
+}
+
+.pdf-scroll-box iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 760px;
+    border: 0;
+    display: block;
+}
+
+/* Carte OpenStreetMap + panneau d'infos */
+.map-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+    margin-top: 14px;
+    align-items: stretch;
+}
+
+.osm-map {
+    width: 100%;
+    height: 380px;
+    border-radius: 8px;
+    z-index: 1;
+}
+
+.map-info-panel {
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+}
+
+@media (max-width: 900px) {
+    .map-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .osm-map {
+        height: 300px;
+    }
+}
+
+/* =======================
+   Mode Sombre de la carte
+   ======================= */
+/* Carte en mode sombre quand le thème sombre est activé */
+html.dark-theme .osm-map .leaflet-tile-pane {
+    filter: invert(92%) hue-rotate(180deg) brightness(92%) contrast(95%);
+}
+
+html.dark-theme .osm-map .leaflet-marker-pane,
+html.dark-theme .osm-map .leaflet-popup-pane {
+    filter: none;
+}
+
+/* ===========================================================================
+   Couleur des boutons "copier" (oui, c'est être excessivement pointilleux...)
+   ===========================================================================*/
+
+.copy-btn {
+    margin-left: 6px;
+    padding: 2px 8px;
+    font-size: 0.82rem;
+    border-radius: 4px;
+    border: 1px solid rgba(128, 128, 128, 0.45);
+    background: rgba(128, 128, 128, 0.14);
+    color: inherit;
+    cursor: pointer;
+}
+
+.copy-btn:hover {
+    background: rgba(128, 128, 128, 0.25);
+}
+
+html.dark-theme .copy-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.22);
+    color: rgba(255, 255, 255, 0.88);
+}
+
+html.dark-theme .copy-btn:hover {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+/*========================
+  SÉPARATION de index.html
+  ========================*/
+.card-divider {
+    border: 0;
+    border-top: 1px solid rgba(128, 128, 128, 0.35);
+    margin: 20px 0;
 }

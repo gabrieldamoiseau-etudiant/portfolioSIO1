@@ -7,14 +7,13 @@
     <link rel="stylesheet" href="../css/style.css">
     <script src="../js/script.js" defer></script>
     <script>
-    // Si le localStorage indique "dark", on applique la classe dès le chargement
-    if (localStorage.getItem('theme') === 'dark') {
-         document.documentElement.classList.add('dark-theme');
-    }
-</script>
+        // Si le localStorage indique "dark", on applique la classe dès le chargement
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-theme');
+        }
+    </script>
 </head>
 <body>
-
     <header class="navbar">
         <nav class="nav-links">
             <a href="../index.html">Accueil</a>
@@ -25,20 +24,22 @@
             <span class="separator">|</span>
             <a href="../html/infosutiles.html">Informations Pratiques</a>
         </nav>
+
         <div class="titre-site">
             <span class="titre-site"><strong>Portfolio étudiant de Gabriel DAMOISEAU | Compétences</strong></span>
         </div>
+
         <div class="switch-container">
-    <abbr title="Icône Soleil par Ngan Le Quynh via Vecteezy.com">
-        <img src="../images/soleil.svg" alt="Soleil">
-    </abbr>
-    <label class="switch">
-        <input type="checkbox" id="theme-checkbox">
-        <span class="slider"></span>
-    </label>
-    <abbr title="Icône Lune par Ngan Le Quynh via Vecteezy.com">
-        <img src="../images/lune.svg" alt="Lune">
-    </abbr>
+            <abbr title="Icône Soleil par Ngan Le Quynh via Vecteezy.com">
+                <img src="../images/soleil.svg" alt="Soleil">
+            </abbr>
+            <label class="switch">
+                <input type="checkbox" id="theme-checkbox">
+                <span class="slider"></span>
+            </label>
+            <abbr title="Icône Lune par Ngan Le Quynh via Vecteezy.com">
+                <img src="../images/lune.svg" alt="Lune">
+            </abbr>
         </div>
     </header>
 
@@ -49,7 +50,7 @@
             <br>
 
             <div class="skill-card">
-                <h2>Systèmes & Réseaux</h2>
+                <h2>Systèmes &amp; Réseaux</h2>
                 <ul>
                     <li><strong>Linux :</strong> Debian, Arch Linux (gestion sous divers environnements de bureau comme KDE Plasma, GNOME, LXQt, XFCE, Deepin, ou en mode console noGUI via Bash, Shell, Python, Fish).</li>
                     <li><strong>Windows :</strong> Administration de Windows 10 et 11.</li>
@@ -66,22 +67,48 @@
                     <li><strong>Bases de données :</strong> Gestion et requêtage SQL.</li>
                 </ul>
             </div>
+
+            <div class="skill-card">
+                <h2><br>Méthodes &amp; outils du quotidien</h2>
+                <ul>
+                    <li>git / GitHub</li>
+                    <li>Travail en ligne de commande</li>
+                    <li>Diagnostic système</li>
+                    <li>Lecture de logs</li>
+                    <li>Gestion de fichiers et environnements locaux/distants</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h2><br>Électronique &amp; matériel</h2>
+                <ul>
+                    <li>Microcontrôleurs Arduino</li>
+                    <li>Diagnostic/maintenance matérielle de base et systèmes embarqués légers</li>
+                </ul>
+            </div>
         </section>
     </main>
 
     <footer class="footer">
         <div class="footer-col">
             <h4>CONTACT :</h4>
-            <p>Mail : gabrielXXX@XXX.fr</p>
-            <p>N° Tel : 07 XX XX XX XX</p>
+            <p>
+                Mail : <a href="mailto:gabrieldamoiseau.mobile@gmail.com" id="contact-email">gabrieldamoiseau.mobile@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="gabrieldamoiseau.mobile@gmail.com">Copier</button>
+            </p>
+            <p>
+                N° Tel : <a href="tel:+33784072355" id="contact-phone">07 84 07 23 55</a>
+                <button type="button" class="copy-btn" data-copy="07 84 07 23 55">Copier</button>
+            </p>
         </div>
+
         <div class="footer-col footer-right">
             <p><a href="../html/mentionslegales.html">Mentions Légales</a></p>
-            <p>Site étudiant — Licence 
-            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+            <p>
+                Site étudiant — Licence
+                <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
             </p>
         </div>
     </footer>
-
 </body>
 </html>

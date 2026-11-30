@@ -7,14 +7,13 @@
     <link rel="stylesheet" href="../css/style.css">
     <script src="../js/script.js" defer></script>
     <script>
-    // Si le localStorage indique "dark", on applique la classe dès le chargement
-    if (localStorage.getItem('theme') === 'dark') {
-        document.documentElement.classList.add('dark-theme');
-    }
+        // Si le localStorage indique "dark", on applique la classe dès le chargement
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-theme');
+        }
     </script>
 </head>
 <body>
-
     <header class="navbar">
         <nav class="nav-links">
             <a href="../index.html">Accueil</a>
@@ -25,24 +24,26 @@
             <span class="separator">|</span>
             <a href="../html/infosutiles.html">Informations Pratiques</a>
         </nav>
+
         <div class="titre-site">
             <span class="titre-site"><strong>Portfolio étudiant de Gabriel DAMOISEAU | Mentions Légales</strong></span>
         </div>
+
         <div class="switch-container">
-    <abbr title="Icône Soleil par Ngan Le Quynh via Vecteezy.com">
-        <img src="../images/soleil.svg" alt="Soleil">
-    </abbr>
-    <label class="switch">
-        <input type="checkbox" id="theme-checkbox">
-        <span class="slider"></span>
-    </label>
-    <abbr title="Icône Lune par Ngan Le Quynh via Vecteezy.com">
-        <img src="../images/lune.svg" alt="Lune">
-    </abbr>
+            <abbr title="Icône Soleil par Ngan Le Quynh via Vecteezy.com">
+                <img src="../images/soleil.svg" alt="Soleil">
+            </abbr>
+            <label class="switch">
+                <input type="checkbox" id="theme-checkbox">
+                <span class="slider"></span>
+            </label>
+            <abbr title="Icône Lune par Ngan Le Quynh via Vecteezy.com">
+                <img src="../images/lune.svg" alt="Lune">
+            </abbr>
         </div>
     </header>
 
-<main class="main-container">
+    <main class="main-container">
         <section class="content-section">
             <h1>Mentions légales</h1>
             <p>Ce site a été réalisé dans le cadre d'un projet étudiant en 1re année de BTS SIO.</p>
@@ -64,9 +65,10 @@
                 <br>
                 <h2>Propriété intellectuelle et licence</h2>
                 <ul>
-                <li>Sauf mention contraire, les textes et la structure du site sont mis à disposition sous licence <strong>CC BY-NC-SA 4.0</strong>.</p>
-                <li>Tel que défini par l'article L122-5 du Code de la propriété intellectuelle, les usages pédagogiques sont bien sûr autorisés, moyennant les contraintes définies dans ce même article.</p>
-                <li>Les images et icônes externes restent la propriété de leurs auteurs respectifs et font l'objet d'une attribution lorsqu'elle est requise.</p>
+                    <li>Sauf mention contraire, les textes et la structure du site sont mis à disposition sous licence <strong>CC BY-NC-SA 4.0</strong>.</li>
+                    <li>Tel que défini par l'article L122-5 du Code de la propriété intellectuelle, les usages pédagogiques sont bien sûr autorisés, moyennant les contraintes définies dans ce même article.</li>
+                    <li>Les images et icônes externes restent la propriété de leurs auteurs respectifs et font l'objet d'une attribution lorsqu'elle est requise.</li>
+                    <li>La carte de la page « Informations Pratiques » utilise les services de <a href="https://leafletjs.com/" target="_blank" rel="noopener noreferrer"><strong>Leaflet</strong></a> et d'<a href="https://www.esrifrance.fr/fr-fr/produits/capacites/cartographie/fonctionnalites-cartographie" target="_blank" rel="noopener noreferrer"><strong>Esri</strong></a>.</li>
                 </ul>
             </div>
 
@@ -74,8 +76,9 @@
                 <br>
                 <h2>Données personnelles et stockage local</h2>
                 <ul>
-                <li>Ce site ne dispose pas de base de données ni de formulaire collectant des données à des fins commerciales.</p>
-                <li>Le choix du thème d'affichage (clair ou sombre) est enregistré localement dans le navigateur de l'utilisateur via le <strong>localStorage</strong> afin d'assurer le confort de lecture d'une page à l'autre.</p>
+                    <li>Ce site ne dispose pas de base de données ni de formulaire collectant des données à des fins commerciales.</li>
+                    <li>Le choix du thème d'affichage (clair ou sombre) est enregistré localement dans le navigateur de l'utilisateur via le <strong>localStorage</strong> afin d'assurer le confort de lecture d'une page à l'autre.</li>
+                    <li>La page « Informations Pratiques » charge des ressources cartographiques externes (Leaflet et les tuiles Esri) lors de l'affichage de la carte, ce qui implique des requêtes réseau vers ces fournisseurs tiers (et donc la transmission technique de données standard de connexion comme l'adresse IP au serveur qui sert les tuiles).</li>
                 </ul>
             </div>
         </section>
@@ -83,18 +86,24 @@
 
     <footer class="footer">
         <div class="footer-col">
-            <br>
             <h4>CONTACT :</h4>
-            <p>Mail : gabrielXXX@XXX.fr</p>
-            <p>N° Tel : 07 XX XX XX XX</p>
+            <p>
+                Mail : <a href="mailto:gabrieldamoiseau.mobile@gmail.com" id="contact-email">gabrieldamoiseau.mobile@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="gabrieldamoiseau.mobile@gmail.com">Copier</button>
+            </p>
+            <p>
+                N° Tel : <a href="tel:+33784072355" id="contact-phone">07 84 07 23 55</a>
+                <button type="button" class="copy-btn" data-copy="07 84 07 23 55">Copier</button>
+            </p>
         </div>
+
         <div class="footer-col footer-right">
-            <p><a href="../html/mentionslegales.html">Mentions Légales</a></p>
-            <p>Site étudiant — Licence 
-            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+            <p><a href="../html/mentionslegales.html" class="active">Mentions Légales</a></p>
+            <p>
+                Site étudiant — Licence
+                <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
             </p>
         </div>
     </footer>
-
 </body>
 </html>
