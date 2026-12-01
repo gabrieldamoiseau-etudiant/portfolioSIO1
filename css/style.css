@@ -56,10 +56,10 @@ body {
     padding: 1rem 2rem;
     display: flex;
     justify-content: space-between; /* Espace les blocs aux extrémités */
-    align-items: center;           /* Centre verticalement les éléments */
-    position: sticky;              /* Reste collée en haut lors du défilement */
-    top: 0;                        /* Se fixe à 0px du haut de la fenêtre */
-    z-index: 100;                  /* Passe au-dessus du contenu quand on scrolle */
+    align-items: center;            /* Centre verticalement les éléments */
+    position: sticky;               /* Reste collée en haut lors du défilement */
+    top: 0;                         /* Se fixe à 0px du haut de la fenêtre */
+    z-index: 100;                   /* Passe au-dessus du contenu quand on scrolle */
 }
 
 .titre-site {
@@ -174,7 +174,7 @@ html.dark-theme .slider:before {
     background-color: var(--bg-card);
     width: 90%;                    /* S'adapte aux petits écrans */
     max-width: 850px;              /* Plafonne la largeur sur grand écran */
-    margin: 2rem auto;             /* Centre horizontalement avec marge haut/bas */
+    margin: 2% auto;             /* Centre horizontalement avec marge haut/bas */
     padding: 2rem;
     border-radius: 8px;
     border: 1px solid var(--border-color);

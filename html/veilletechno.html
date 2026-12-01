@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infos Utiles - Portfolio DAMOISEAU</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+    <script src="../js/script.js" defer></script>
+    <script>
+        // Si le localStorage indique "dark", on applique la classe dès le chargement
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-theme');
+        }
+    </script>
+</head>
+
+<body>
+    <header class="navbar">
+        <nav class="nav-links">
+            <a href="../index.html">Accueil</a>
+            <span class="separator">|</span>
+            <a href="../html/etudes.html">Études</a>
+            <span class="separator">|</span>
+            <a href="../html/competences.html">Compétences</a>
+            <span class="separator">|</span>
+            <a href="../html/infosutiles.html">Informations Pratiques</a>
+            <span class="separator">|</span>
+            <a href="../html/veilletechno.html" class="active">Veille Technologique</a>
+        </nav>
+
+        <div class="titre-site">
+            <span class="titre-site"><strong>Portfolio étudiant de Gabriel DAMOISEAU | Informations Pratiques</strong></span>
+        </div>
+
+        <div class="switch-container">
+            <abbr title="Icône Soleil par Ngan Le Quynh via Vecteezy.com">
+                <img src="../images/soleil.svg" alt="Soleil">
+            </abbr>
+            <label class="switch">
+                <input type="checkbox" id="theme-checkbox">
+                <span class="slider"></span>
+            </label>
+            <abbr title="Icône Lune par Ngan Le Quynh via Vecteezy.com">
+                <img src="../images/lune.svg" alt="Lune">
+            </abbr>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="content-section">
+            <h4>Informations Pratiques</h4>
+            <h1>CV, Motivations &amp; Mobilité</h1>
+
+            <!-- Bloc 1 : Afficheur PDF dans une zone dédiée -->
+            <div class="skill-card">
+                <div class="doc-toolbar">
+                    <div class="doc-tabs" role="tablist" aria-label="Documents disponibles">
+                        <button type="button" class="doc-btn is-active" data-doc="../documents/CV_Gabriel_Damoiseau_SISR_Stage_2027.pdf" data-label="CV (PDF)">
+                            Curriculum Vitae
+                        </button>
+                        <button type="button" class="doc-btn" data-doc="../documents/LM_Gabriel_Damoiseau_SISR_Stage_2027.pdf" data-label="Lettre de motivation (PDF)">
+                            Lettre de motivation
+                        </button>
+                    </div>
+
+                    <div class="doc-actions">
+                        <button type="button" class="doc-btn doc-btn-secondary" id="toggle-doc-height">
+                            Agrandir la zone
+                        </button>
+                        <a id="doc-direct-link" href="../documents/CV_Gabriel_Damoiseau_SISR_Stage_2027.pdf" target="_blank" rel="noopener noreferrer" class="doc-link">
+                            Ouvrir / Télécharger le PDF
+                        </a>
+                    </div>
+                </div>
+
+                <p id="doc-caption" class="doc-caption">Document affiché : CV (PDF) - Stage BTS SIO SISR (24 mai au 25 juin 2027)</p>
+
+                <!-- Zone dédiée au défilement du PDF (indépendante du défilement global) -->
+                <div id="pdf-scroll-box" class="pdf-scroll-box">
+                    <iframe id="pdf-frame" src="../documents/CV_Gabriel_Damoiseau_SISR_Stage_2027.pdf" title="Aperçu du document PDF" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <!-- Bloc 2 : Carte OpenStreetMap (Leaflet) -->
+            <div class="skill-card">
+                <h3><br>Parcours &amp; secteur de mobilité (Grand Sud-Ouest)</h3>
+                <p>Cliquez sur un marqueur pour afficher les détails du lieu ou de la zone de stage (24 mai – 25 juin 2027).</p>
+
+                <div class="map-layout">
+                    <div id="osm-map" class="osm-map" aria-label="Carte OpenStreetMap des lieux et zones de mobilité"></div>
+
+                    <aside id="map-info-panel" class="map-info-panel">
+                        <h4 id="map-place-title">Bayonne - Lycée Louis de Foix</h4>
+                        <p id="map-place-role"><strong>Rôle :</strong> BTS SIO (spécialité SISR visée au 2e semestre)</p>
+                        <p id="map-place-desc">Établissement actuel sur la Côte basque, point d'ancrage de ma formation en première année.</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-col">
+            <h4>CONTACT :</h4>
+            <p>
+                Mail : <a href="mailto:7s9so1qg2@mozmail.com" id="contact-email">7s9so1qg2@mozmail.com</a>
+                <button type="button" class="copy-btn" data-copy="7s9so1qg2@mozmail.com">Copier</button>
+            </p>
+            <p>
+                N° Tel : <a href="tel:+337********" id="contact-phone">07 XX XX XX XX</a>
+                <button type="button" class="copy-btn" data-copy="07 ** ** ** **">Copier</button>
+            </p>
+        </div>
+
+        <div class="footer-col footer-right">
+            <p><a href="../html/mentionslegales.html">Mentions Légales</a></p>
+            <p>
+                Site étudiant — Licence
+                <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+</body>
+</html>
