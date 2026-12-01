@@ -189,6 +189,24 @@ html.dark-theme .slider:before {
     margin-bottom: 1.5rem;
 }
 
+.gif-linux {
+  display: block;
+  max-width: 50px; /* Ajuste selon la taille souhaitée */
+  width: 100%;     /* S'adapte si l'écran est plus étroit que max-width */
+  height: auto;    /* Conserve les proportions d'origine sans déformation */
+  margin-top: 12px;
+  border-radius: 20px;
+}
+
+.gif-bsod {
+  width: 100vw;
+  height: 100dvh; /* s'adapte mieux aux barres dynamiques que 100vh */
+  background-color: #0078d7; /* Bleu classique Windows 10 */
+  color: #ffffff;
+  overflow: hidden;
+  padding: 0% 0%;
+}
+
 .content-section h1 {
     color: var(--accent-color);
     margin-bottom: 1rem;
@@ -356,9 +374,9 @@ html.dark-theme .osm-map .leaflet-popup-pane {
     filter: none;
 }
 
-/* ===========================================================================
-   Couleur des boutons "copier" (oui, c'est être excessivement pointilleux...)
-   ===========================================================================*/
+/* ====================================================================================
+   Couleur des boutons "copier" (oui, c'est être excessivement pointilleux, je sais...)
+   ====================================================================================*/
 
 .copy-btn {
     margin-left: 6px;
